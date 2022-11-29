@@ -1,12 +1,14 @@
 Interfaz basica para realizar los comandos GOT
+
 Realizar los cambios por medio de los comandos de consola
 
+Crear una base de datos para guardar los cambios realziados por medio de consola 
 
-Programar una interfaz de consola para interactuar con Got.
-Programar el uso de comandos de consola para realizar cambios en los datos requeridos.
-Programar la guía de ayuda sobre los posibles comandos a utilizar.
-Programar una base de datos para el almacenamiento de la información.
-Programar la interacción con la base de datos.
-Programar la arquitectura cliente-servidor.
-Programar la visualización de las peticiones del cliente al servidor.
-Programar el registro de los cambios sobre los archivos.
+Interaccion entre la base de datos, REST Apis y el codigo de c++
+
+Arquitectura de cliente-servidor
+
+Mostrar en pantalla las peticiones del cliente con el servidor
+
+LLevar un registro de los cambios sobre los archivos.
+
